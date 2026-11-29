@@ -6,7 +6,7 @@
 #   pip install --no-deps -e .
 
 numpy==1.26.4
-scipy==1.14.1
+scipy==1.15.3
 pandas==2.2.3
 scikit-learn==1.5.2
 torch==2.5.1
