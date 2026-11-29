@@ -5,7 +5,7 @@
 #   pip install -r requirements.txt
 #   pip install --no-deps -e .
 
-numpy==1.26.4
+numpy==2.2.6
 scipy==1.14.1
 pandas==2.2.3
 scikit-learn==1.5.2
