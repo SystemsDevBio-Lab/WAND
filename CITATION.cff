@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use WAND in your research, please cite the accompanying manuscript."
+title: "WAND: Weakly supervised And Niche-informed Denoiser for spatial transcriptomics"
+type: software
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/SystemsDevBio-Lab/WAND"
+authors:
+  - family-names: "Li"
+    given-names: "Guohao"
+    affiliation: "Fudan University"
+  - family-names: "Zeng"
+    given-names: "Xiaonan"
+    affiliation: "Fudan University"
+  - family-names: "Wang"
+    given-names: "Ya"
+    affiliation: "Fudan University"
+  - family-names: "Xu"
+    given-names: "Yichi"
+    affiliation: "Fudan University"
+    email: "xuyichi@fudan.edu.cn"
+preferred-citation:
+  type: article
+  title: "Toward digital in situ reconstruction through weakly supervised spatial transcriptomic denoising"
+  authors:
+    - family-names: "Li"
+      given-names: "Guohao"
+    - family-names: "Zeng"
+      given-names: "Xiaonan"
+    - family-names: "Wang"
+      given-names: "Ya"
+    - family-names: "Xu"
+      given-names: "Yichi"

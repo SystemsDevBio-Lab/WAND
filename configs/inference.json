@@ -1,0 +1,6 @@
+{
+  "matrix_layer": "X",
+  "device": "auto",
+  "batch_size": 256,
+  "threads": null
+}

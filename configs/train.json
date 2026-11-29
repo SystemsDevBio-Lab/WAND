@@ -1,0 +1,15 @@
+{
+  "train": {
+    "epochs": 20,
+    "learning_rate": 0.00005,
+    "weight_decay": 0.0001,
+    "lr_schedule": "cosine",
+    "use_amp": true,
+    "seed": 42,
+    "device": "auto",
+    "batch_size": 256,
+    "matrix_layer": "X",
+    "threads": null,
+    "grad_clip_norm": 1.0
+  }
+}
