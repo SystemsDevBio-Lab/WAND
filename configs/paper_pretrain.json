@@ -1,0 +1,64 @@
+{
+  "model": {
+    "hidden_dim": 128,
+    "gene_dim": 64,
+    "num_heads": 4,
+    "transformer_layers": 4,
+    "dropout": 0.1,
+    "axial_hidden_dim": 64,
+    "axial_heads": 4,
+    "role_capacity": 32,
+    "axial_attention_dropout": 0.0,
+    "axial_ffn_dropout": 0.1
+  },
+  "context": {
+    "context_gene_count": 64,
+    "per_role": 32,
+    "neighbors": 6,
+    "tau": 2.5,
+    "min_detection": 0.01,
+    "max_candidates": 8192,
+    "ring_ks": [8, 16, 32, 64],
+    "distance_multiplier": 4.5
+  },
+  "supervision": {
+    "alpha": 0.05,
+    "k_values": [6, 8, 10, 12, 15, 18],
+    "block_size": 80,
+    "n_permutations": 1000,
+    "n_bootstrap": 1000,
+    "min_lcf": 0.5,
+    "min_component_size": 3,
+    "max_halo_graph_distance": 3,
+    "active_tissue_quantile": 0.2,
+    "q_low": 0.3,
+    "q_mid": 0.5,
+    "q_hi": 0.78
+  },
+  "loss": {
+    "class_weights": [1.0, 1.0, 1.35, 0.25],
+    "exist_weight": 0.7,
+    "hard_weight": 0.7,
+    "uncertainty_weight": 0.15,
+    "local_meso_weight": 0.2,
+    "local_weight": 0.5,
+    "meso_weight": 0.5
+  },
+  "train": {
+    "epochs": 20,
+    "learning_rate": 0.00005,
+    "weight_decay": 0.0001,
+    "lr_schedule": "cosine",
+    "min_lr_ratio": 0.1,
+    "use_amp": true,
+    "seed": 42,
+    "device": "auto",
+    "batch_size": 5120,
+    "matrix_layer": "X",
+    "threads": null,
+    "grad_clip_norm": 1.0,
+    "context_resampling": true,
+    "context_stable_per_role": 16,
+    "context_pool_per_role": 64
+  }
+}
