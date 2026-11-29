@@ -1,6 +1,6 @@
 # Pinned reference environment tested on Python 3.10.18 (Linux).
-# For NVIDIA CUDA 12.4 (tested with torch==2.5.1+cu124), install PyTorch first:
-#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+# For NVIDIA CUDA 12.4 (tested with torch==2.14.1+cu124), install PyTorch first:
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu124
 # Then install the remaining packages and WAND:
 #   pip install -r requirements.txt
 #   pip install --no-deps -e .
@@ -9,7 +9,7 @@ numpy==1.26.4
 scipy==1.14.1
 pandas==2.2.3
 scikit-learn==1.5.2
-torch==2.5.1
+torch==2.14.1
 anndata==0.11.4
 
 # Optional: Leiden spatial-domain clustering evaluation and Space Ranger I/O
